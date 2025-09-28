@@ -2,13 +2,13 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/f8a0839d-837b-41ea-890c-2bba705642ca
+**URL**: https://ecommerce798.netlify.app/
 
 ## How can I edit this code?
 
 There are several ways of editing your application.
 
-Simply visit the [ Project](https://lovable.dev/projects/f8a0839d-837b-41ea-890c-2bba705642ca) and start prompting.
+Simply visit the [Ecommerce Project](https://ecommerce798.netlify.app/) and start prompting.
 
 **Use your preferred IDE**
 
@@ -56,10 +56,10 @@ This project is built with:
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/f8a0839d-837b-41ea-890c-2bba705642ca) and click on Share -> Publish.
+Simply open [Ecommerce](https://ecommerce.dev/projects/f8a0839d-837b-41ea-890c-2bba705642ca) and click on Share -> Publish.
 
 Yes, you can!
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Read more here: [Setting up a custom domain](https://docs.ecommerce.dev/tips-tricks/custom-domain#step-by-step-guide)
